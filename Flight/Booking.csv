@@ -1,0 +1,4 @@
+BookingID,FlightNumber,PassengerID,NumberOfSeats,SeatPositions,PaymentMethod,PaymentAmount
+2,A123,1,2,A1-T5,Credit Card,4400.0
+4,A123,2,1,L7,credit card,2200.0
+5,A123,1,2,A6-V2,Credit Card,4400.0
